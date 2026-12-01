@@ -24,3 +24,14 @@ Bộ quy chuẩn ngữ cảnh và hướng dẫn làm việc dành cho các phi�
 
 ## Quyền riêng tư
 Không đưa vào repository tên thật, ngày sinh, địa chỉ, mã lớp, thông tin định danh, thông tin tài khoản, hoặc dữ liệu nghiên cứu/thí nghiệm chưa được phép công bố.
+
+## Bộ tài liệu do Grok đề xuất
+
+Các tệp Grok được lưu riêng trong thư mục [`grok/`](grok/), không ghi đè bộ quy chuẩn ChatGPT hoặc hồ sơ Gemini:
+
+- [Grok – README](grok/README.md)
+- [Grok – Định dạng và kỹ thuật](grok/01-formatting-and-technical.md)
+- [Grok – Slide và thuyết trình](grok/02-presentation-and-ppt.md)
+- [Grok – Học thuật và phòng thí nghiệm](grok/03-academic-and-lab.md)
+- [Grok – Sư phạm Hóa học và STEM](grok/04-pedagogy-and-stem.md)
+- [Grok – Thư viện prompt](grok/05-prompt-templates.md)

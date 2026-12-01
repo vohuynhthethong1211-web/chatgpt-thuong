@@ -13,6 +13,7 @@ Bộ quy chuẩn ngữ cảnh và hướng dẫn làm việc dành cho các phi�
 3. [Học thuật và phòng thí nghiệm](03-academic-and-lab.md)
 4. [Sư phạm hóa học và STEM](04-pedagogy-and-stem.md)
 5. [Mẫu prompt](05-prompt-templates.md)
+6. [Hồ sơ ngữ cảnh do Gemini đề xuất](06-gemini-personal-context.md) — lưu riêng để đối chiếu, chưa hợp nhất với các quy chuẩn hiện có.
 
 ## Nguyên tắc sử dụng
 - Xem đây là hướng dẫn hỗ trợ, không thay thế yêu cầu cụ thể trong cuộc trò chuyện hiện tại.
